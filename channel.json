@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1795680194557,
+  "sequence": 1795689688441,
   "state": "ready",
   "minimum_patcher": "0.5.3",
   "latest_patcher": "0.5.3",
@@ -19,14 +19,14 @@
   "patcher_url": "https://github.com/ZuyaKazama/azur-promilia-indonesia/releases/tag/patcher-v0.5.3",
   "reason": "Patch Bahasa Indonesia (terjemahan mesin dari data English CPDD).",
   "data": {
-    "version": "id-20261126-01",
-    "url": "https://github.com/ZuyaKazama/azur-promilia-indonesia/releases/download/data-id-20261126-01/english-data.zip",
-    "size": 8017170,
-    "sha256": "7b560cde3cbb4b829f6a7fc1a56a7945e8b8a937538572d34323dfd0b971967f",
+    "version": "id-20261126-02",
+    "url": "https://github.com/ZuyaKazama/azur-promilia-indonesia/releases/download/data-id-20261126-02/english-data.zip",
+    "size": 8028039,
+    "sha256": "3738a7399bb37aa1ffd4e1573953a66f98779f6499aca6709405f1257c6a1f22",
     "files": {
       "english.catalog.json.gz": {
-        "size": 8003333,
-        "sha256": "343ced206c050e3265d1ca6d85757f202c5c307372b6e6d2917c69370980d1ad"
+        "size": 8014197,
+        "sha256": "ef728164004e49abd3d0f7fb3edd528b700152d6d411eddc9955a3adc15269e0"
       },
       "mapping.json": {
         "size": 942,
